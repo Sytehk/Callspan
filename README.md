@@ -4,6 +4,7 @@
 
 Callspan is a comprehensive cloud-based solution for managing automated calling campaigns, AI-powered voice agents, SMS communication, contact management, and customer engagement. Built for businesses of all sizes looking to streamline their outbound and inbound communications.
 
+![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-8.2+-purple.svg)
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-red.svg)
 ![React](https://img.shields.io/badge/React-19.x-blue.svg)
@@ -971,3 +972,8 @@ Built with:
 - [Deepgram](https://deepgram.com/) - Speech-to-Text
 - [OpenAI](https://openai.com/) - Text-to-Speech
 - [OpenRouter](https://openrouter.ai/) - LLM Access
+
+---
+
+**Version**: 1.1.0
+**Last Updated**: September 25, 2026
